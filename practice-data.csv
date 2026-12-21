@@ -1,0 +1,25 @@
+service_id,name,duration_min,price,available_slot
+SERVICE-0001,Deep Home Cleaning,84,306,11:00
+SERVICE-0002,Express Clothes Drying,16,374,11:00
+SERVICE-0003,Quick Touch-Up Painting,19,375,09:00
+SERVICE-0004,Full Room Wall Painting,73,117,15:30
+SERVICE-0005,Kitchen Grease Cleaning,29,290,11:00
+SERVICE-0006,Sofa Steam Cleaning,51,125,11:00
+SERVICE-0007,Balcony Pressure Wash,78,321,11:00
+SERVICE-0008,Bathroom Sanitization,61,246,11:00
+SERVICE-0009,Exterior Gate Painting,81,101,11:00
+SERVICE-0010,Carpet Vacuum & Wash,54,185,15:30
+SERVICE-0011,Curtain Steam Drying,22,166,15:30
+SERVICE-0012,Glass Window Cleaning,24,400,11:00
+SERVICE-0013,Ceiling Texture Painting,85,433,09:00
+SERVICE-0014,AC Duct Cleaning,73,132,11:00
+SERVICE-0015,Floor Scrubbing & Polish,65,233,09:00
+SERVICE-0016,Mattress Dust Removal,41,122,15:30
+SERVICE-0017,Wood Door Varnishing,74,138,11:00
+SERVICE-0018,Quick Blanket Drying,18,401,15:30
+SERVICE-0019,Interior Accent Wall Paint,66,81,15:30
+SERVICE-0020,Wardrobe Dusting & Clean,58,174,15:30
+SERVICE-0021,Terrace Waterproof Coating,70,342,15:30
+SERVICE-0022,Shoe Rack & Entry Cleaning,33,380,11:00
+SERVICE-0023,Rapid Shirt Press & Dry,25,281,09:00
+SERVICE-0024,Staircase Grill Painting,45,207,15:30
